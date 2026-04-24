@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sky-500: #0EA5E9;
+  --color-sky-600: #0284C7;
+  --color-sky-700: #0369A1;
+  --color-orange-500: #F97316;
+  --color-orange-600: #EA580C;
+}
+
+html {
+  scroll-behavior: smooth;
+}
