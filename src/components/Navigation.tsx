@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Menu, X, Car, Flame, Utensils, Apple } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -35,13 +35,21 @@ export default function Navigation() {
       <div className="max-w-6xl mx-auto px-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
-            <div className="bg-sky-500 p-2 rounded-lg">
-              <Car className="w-6 h-6 text-white" />
+          <Link href="/" className="flex items-center gap-3">
+            <img 
+              src="/logo-icon.svg" 
+              alt="ChillSpot" 
+              className="w-10 h-10"
+            />
+            <div className="flex flex-col">
+              <span className={`font-bold text-xl ${scrolled ? "text-slate-900" : "text-white"}`}>
+                <span className="font-extrabold">Chill</span>
+                <span className="font-light text-sky-500">Spot</span>
+              </span>
+              <span className={`text-xs tracking-wider ${scrolled ? "text-slate-500" : "text-white/70"}`}>
+                CAR WASH • GRILL • FRESH
+              </span>
             </div>
-            <span className={`font-bold ${scrolled ? "text-slate-900" : "text-white"}`}>
-              Sparkle
-            </span>
           </Link>
 
           {/* Desktop Nav */}
@@ -59,7 +67,7 @@ export default function Navigation() {
             ))}
             <Link
               href="/#booking"
-              className="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2.5 rounded-full font-semibold transition-colors"
+              className="bg-gradient-to-r from-sky-500 to-sky-600 hover:from-sky-600 hover:to-sky-700 text-white px-5 py-2.5 rounded-full font-semibold transition-all shadow-md hover:shadow-lg"
             >
               Book Now
             </Link>
@@ -91,7 +99,7 @@ export default function Navigation() {
               <Link
                 href="/#booking"
                 onClick={() => setIsOpen(false)}
-                className="bg-orange-500 text-white px-5 py-2.5 rounded-full font-semibold text-center"
+                className="bg-gradient-to-r from-sky-500 to-sky-600 text-white px-5 py-2.5 rounded-full font-semibold text-center"
               >
                 Book Now
               </Link>

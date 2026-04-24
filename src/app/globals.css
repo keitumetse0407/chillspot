@@ -1,11 +1,22 @@
 @import "tailwindcss";
+@import "./brand.css";
 
 @theme {
+  /* Primary - Car/Clean - Sky Blue */
+  --color-sky-400: #38BDF8;
   --color-sky-500: #0EA5E9;
   --color-sky-600: #0284C7;
   --color-sky-700: #0369A1;
+  
+  /* Secondary - Fire/Food - Orange */
+  --color-orange-400: #FB923C;
   --color-orange-500: #F97316;
   --color-orange-600: #EA580C;
+  
+  /* Fresh - Green */
+  --color-green-400: #4ADE80;
+  --color-green-500: #22C55E;
+  --color-green-600: #16A34A;
 }
 
 html {

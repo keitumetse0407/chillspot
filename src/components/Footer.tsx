@@ -8,14 +8,15 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="bg-sky-500 p-2 rounded-lg">
-                <span className="text-white font-bold">S</span>
+            <div className="flex items-center gap-3 mb-4">
+              <img src="/logo-icon.svg" alt="ChillSpot" className="w-10 h-10" />
+              <div>
+                <span className="font-bold text-xl"><span className="font-extrabold">Chill</span><span className="font-light text-sky-400">Spot</span></span>
+                <p className="text-xs text-slate-500 tracking-wider">CAR WASH • GRILL • FRESH</p>
               </div>
-              <span className="font-bold text-xl">Sparkle Car Wash & Grill</span>
             </div>
             <p className="text-slate-400">
-              Your one-stop destination for a spotless car and delicious grilled meals.
+              Your one-stop destination for a spotless car and delicious grilled meals. Clean cars, great food.
             </p>
           </div>
 
@@ -54,7 +55,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-slate-800 mt-8 pt-8 text-center text-slate-500">
-          <p>&copy; {new Date().getFullYear()} Sparkle Car Wash & Grill. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} ChillSpot. All rights reserved. | Car Wash • Grill • Fresh</p>
         </div>
       </div>
     </footer>

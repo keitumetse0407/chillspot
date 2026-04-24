@@ -1,0 +1,28 @@
+:root {
+  /* Primary - Car/Clean */
+  --color-sky-400: #38BDF8;
+  --color-sky-500: #0EA5E9;
+  --color-sky-600: #0284C7;
+  --color-sky-700: #0369A1;
+  
+  /* Secondary - Fire/Food */
+  --color-orange-400: #FB923C;
+  --color-orange-500: #F97316;
+  --color-orange-600: #EA580C;
+  
+  /* Fresh/Produce */
+  --color-green-400: #4ADE80;
+  --color-green-500: #22C55E;
+  --color-green-600: #16A34A;
+  
+  /* Neutrals */
+  --color-dark: #1F2937;
+  --color-gray: #6B7280;
+  --color-light: #F9FAFB;
+}
+
+/* Logo Font */
+.font-logo {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 800;
+}

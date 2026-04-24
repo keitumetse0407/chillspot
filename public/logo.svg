@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9"/>
+      <stop offset="100%" style="stop-color:#0284C7"/>
+    </linearGradient>
+    <linearGradient id="fireGradient" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#F97316"/>
+      <stop offset="100%" style="stop-color:#EA580C"/>
+    </linearGradient>
+  </defs>
+  
+  <g transform="translate(10, 10)">
+    <!-- Water Drop / Sparkle (clean car) -->
+    <path d="M25 8 C25 8 15 30 5 40 C-5 50 5 60 15 60 C25 60 35 60 35 50 C25 40 25 8 25 8 Z" fill="url(#skyGradient)"/>
+    <line x1="20" y1="35" x2="40" y2="35" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+    <line x1="20" y1="25" x2="35" y2="10" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+    <line x1="20" y1="45" x2="35" y2="60" stroke="#0EA5E9" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Flame (grilled food) -->
+    <path d="M55 60 Q60 40 55 25 Q65 35 60 20 Q70 35 65 15 Q80 40 75 60 Z" fill="url(#fireGradient)"/>
+    <circle cx="45" cy="40" r="4" fill="#22C55E"/>
+  </g>
+  
+  <text x="95" y="55" font-family="system-ui,sans-serif" font-size="42" font-weight="800" fill="#1F2937">Chill</text>
+  <text x="195" y="55" font-family="system-ui,sans-serif" font-size="42" font-weight="300" fill="#0EA5E9">Spot</text>
+  <text x="95" y="80" font-family="system-ui,sans-serif" font-size="14" font-weight="500" fill="#6B7280" letter-spacing="2">CAR WASH • GRILL • FRESH</text>
+</svg>

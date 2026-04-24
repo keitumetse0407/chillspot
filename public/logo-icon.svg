@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9"/>
+      <stop offset="100%" style="stop-color:#0284C7"/>
+    </linearGradient>
+    <linearGradient id="fg" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#F97316"/>
+      <stop offset="100%" style="stop-color:#EA580C"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#1F2937"/>
+  
+  <!-- Water drop -->
+  <path d="M20 14 C20 14 12 28 6 36 C0 44 8 52 20 52 C32 52 40 44 34 36 C28 28 20 14 20 14 Z" fill="url(#sg)"/>
+  <!-- Sparkle -->
+  <line x1="14" y1="32" x2="28" y2="32" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="14" y1="24" x2="24" y2="14" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="14" y1="40" x2="24" y2="50" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Flame -->
+  <path d="M38 48 Q42 36 38 26 Q46 34 42 20 Q54 36 50 48 Z" fill="url(#fg)"/>
+  <circle cx="32" cy="38" r="3" fill="#22C55E"/>
+</svg>

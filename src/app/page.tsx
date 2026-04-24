@@ -107,7 +107,7 @@ export default function HomePage() {
               Now Open in South Africa
             </span>
             <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
-              Sparkle Your Car,
+              <span className="font-extrabold">Chill</span><span className="font-light text-sky-400">Spot</span> Your Car,
               <br />
               <span className="text-orange-400">Taste the Grill</span>
             </h1>
