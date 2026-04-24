@@ -104,10 +104,10 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto px-4 py-32 relative">
           <div className="max-w-2xl">
             <span className="inline-block bg-orange-500 text-white px-4 py-1.5 rounded-full text-sm font-medium mb-6">
-              Now Open in South Africa
+              NOWADAYS CHILLSPOT
             </span>
             <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
-              <span className="font-extrabold">Chill</span><span className="font-light text-sky-400">Spot</span> Your Car,
+              <span className="font-extrabold">NOWADAYS</span><span className="font-light text-sky-400">CHILLSPOT</span> Your Car,
               <br />
               <span className="text-orange-400">Taste the Grill</span>
             </h1>

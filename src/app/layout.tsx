@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "ChillSpot | Car Wash & Grill | South Africa",
+  title: "NOWADAYS CHILLSPOT | Car Wash & Grill | South Africa",
   description: "Premium car wash services and delicious grilled chicken, russians, fish, and fresh produce. Clean cars, great food - visit ChillSpot!",
   keywords: "car wash, car detailing, grilled chicken, russians, fish and chips, fresh produce, South Africa",
   icons: {

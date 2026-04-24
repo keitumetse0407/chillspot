@@ -11,7 +11,7 @@ export default function Footer() {
             <div className="flex items-center gap-3 mb-4">
               <img src="/logo-icon.svg" alt="ChillSpot" className="w-10 h-10" />
               <div>
-                <span className="font-bold text-xl"><span className="font-extrabold">Chill</span><span className="font-light text-sky-400">Spot</span></span>
+                <span className="font-bold text-xl"><span className="font-extrabold">NOWADAYS</span><span className="font-light text-sky-400">CHILLSPOT</span></span>
                 <p className="text-xs text-slate-500 tracking-wider">CAR WASH • GRILL • FRESH</p>
               </div>
             </div>

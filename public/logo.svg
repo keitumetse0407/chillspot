@@ -22,7 +22,7 @@
     <circle cx="45" cy="40" r="4" fill="#22C55E"/>
   </g>
   
-  <text x="95" y="55" font-family="system-ui,sans-serif" font-size="42" font-weight="800" fill="#1F2937">Chill</text>
-  <text x="195" y="55" font-family="system-ui,sans-serif" font-size="42" font-weight="300" fill="#0EA5E9">Spot</text>
+  <text x="95" y="55" font-family="system-ui,sans-serif" font-size="42" font-weight="800" fill="#1F2937">NOWADYS</text>
+  <text x="215" y="55" font-family="system-ui,sans-serif" font-size="42" font-weight="300" fill="#0EA5E9">CHILLSPOT</text>
   <text x="95" y="80" font-family="system-ui,sans-serif" font-size="14" font-weight="500" fill="#6B7280" letter-spacing="2">CAR WASH • GRILL • FRESH</text>
 </svg>

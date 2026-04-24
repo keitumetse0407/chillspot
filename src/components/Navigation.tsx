@@ -43,8 +43,8 @@ export default function Navigation() {
             />
             <div className="flex flex-col">
               <span className={`font-bold text-xl ${scrolled ? "text-slate-900" : "text-white"}`}>
-                <span className="font-extrabold">Chill</span>
-                <span className="font-light text-sky-500">Spot</span>
+                <span className="font-extrabold">NOWADAYS</span>
+                <span className="font-light text-sky-500">CHILLSPOT</span>
               </span>
               <span className={`text-xs tracking-wider ${scrolled ? "text-slate-500" : "text-white/70"}`}>
                 CAR WASH • GRILL • FRESH

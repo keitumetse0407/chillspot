@@ -1,4 +1,4 @@
-# ChillSpot Brand Guide
+# NOWADAYS CHILLSPOT Brand Guide
 
 ## Investor-Ready Brand Identity
 
